@@ -93,7 +93,7 @@ run from within the PhylUp main folder:
        * taxonomy db: run `update_blastdb taxdb`
        * rank db: repeat the steps listed under 'install the taxonomic rank database'
    
- 
+ ***
  * **To test installation:**      
 run:
 
