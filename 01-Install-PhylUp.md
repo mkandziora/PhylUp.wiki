@@ -21,6 +21,7 @@ make sure the programs are accessible from everywhere, thus add them to your PAT
 * as a normal package: `wget  https://github.com/mkandziora/PhylUp/archive/master.zip`
 * as a git repository: `git clone 'git@github.com:mkandziora/PhylUp.git'`
 
+
 #### 2.b) optional: install a virtual environment
   This is very useful if you want to run it on a cluster and/or do not want to change already installed python packages on your computer.
   A virtual environment will locally install the packages needed.
@@ -92,4 +93,10 @@ run from within the PhylUp main folder:
        * taxonomy db: run `update_blastdb taxdb`
        * rank db: repeat the steps listed under 'install the taxonomic rank database'
    
-   
+ 
+ * **To test installation:**      
+run:
+
+ `python3 ./tests/tests_setup.py`
+ 
+ `pytest tests/test_*`
