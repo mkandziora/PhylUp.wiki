@@ -1,6 +1,6 @@
 
-#### **1. write your analysis file**
-##### A. standard run 
+#### **1. Write your analysis file**
+##### standard run 
 
 This is explaining how to set up an analysis, which will add sequences, that are similar and long enough 
 to the alignment as long as they are no subsequences of an already existing sequence, until the taxon reached the threshold.
@@ -26,7 +26,7 @@ Beside the standard definition, there are more input options, see below. Current
 * **status_end**: This is an option to tell the program how often to run the blast searches. If it is set to 1, it will only blast the input sequences once and adds those found to the alignment. If it is set to 2, it will blast the newly retrieved sequences from the initial blast search and adds those results to the alignment as well. As such the input plus the first round of newly found sequences is blasted. If it is set to 3, it will add one more 'round', etc... 
 
 
-#### **3. start to update your alignment:**
+#### **2. start to update your alignment:**
 
 This should be straight forward - type in your PhylUp main folder:
 
@@ -34,12 +34,12 @@ This should be straight forward - type in your PhylUp main folder:
 
 And now you just need to wait...
 
-#### **4. Concatenate different single-gene PhylUp runs:**
+#### **3. Concatenate different single-gene PhylUp runs:**
     
 After the single-gene PhylUp runs were updated, the data can be combined using [phylogenetic concatenation](https://github.com/mkandziora/phylogenetic_concatenation.git), see for example `example_concat.py`.
 
 
-#### **5. Navigating the output:**
+#### **4. Navigating the output:**
 
 
 During a PhylUp run, several files are being written out:
