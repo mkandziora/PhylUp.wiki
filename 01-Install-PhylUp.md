@@ -1,4 +1,5 @@
 #### 1. install the dependencies:
+On a Linux machine check [here](./install_req.bash) for an example bash code on how to install the required dependencies.
 
 * [PaPaRa](http://sco.h-its.org/exelixis/web/software/papara/index.html) - alignment tool
 * [RAxML-NG](https://github.com/amkozlov/raxml-ng/archive/master.zip) - tree estimation program
@@ -7,9 +8,7 @@
 * [gappa](https://github.com/lczech/gappa/archive/master.zip) - transforms the output from EPA-NG into a readable output
 * [MAFFT](https://mafft.cbrc.jp/alignment/software/linux.html) - alignment tool if a single sequence was provided as input.
 
-On a Linux machine check [here](./install_req.bash) for an example bash code on how to install the required dependencies.
-
-make sure the programs are accessible from everywhere, thus add them to your PATH using the command line:
+Make sure the programs are accessible from everywhere, thus add them to your PATH using the command line:
 * UNIX: `export PATH=$PATH:/path/to/my/program`
 * Windows: `set PATH=%PATH%;C:\path\to\my\program`
 * MAC: `export PATH=$PATH:~/path/to/program`
