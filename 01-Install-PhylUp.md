@@ -17,26 +17,10 @@ make sure the programs are accessible from everywhere, thus add them to your PAT
 
 ***
 
-#### 2.a) download PhylUp using the command line:
+#### 2. download PhylUp using the command line:
 * as a normal package: `wget  https://github.com/mkandziora/PhylUp/archive/master.zip`
 * as a git repository: `git clone 'git@github.com:mkandziora/PhylUp.git'`
 
-
-#### 2.b) optional: install a virtual environment
-  This is very useful if you want to run it on a cluster and/or do not want to change already installed python packages on your computer.
-  A virtual environment will locally install the packages needed.
-
-  `pip install virtualenv` 
-  `virtualenv -p python3 NameOfYourENV`  # you may need to just say `python` instead of `python3`, depending on your system
-
-  To use the virtual machine you need to activate it before doing anything else. 
-  This needs to be done before you start installing software in your virtual maschine or before running PhylUp.
-
-  `source NameOfYourENV/bin/activate`
-
-  and to deactivate it: `deactivate`
-
-***
 
 
 #### 3. install python requirements and dependencies:
@@ -100,3 +84,21 @@ run:
  `python3 ./tests/tests_setup.py`
  
  `pytest tests/test_*`
+
+
+#### optional: install a virtual environment
+  This is very useful if you want to run it on a cluster and/or do not want to change already installed python packages on your computer.
+  A virtual environment will locally install the packages needed.
+
+  `pip install virtualenv` 
+  `virtualenv -p python3 NameOfYourENV`  # you may need to just say `python` instead of `python3`, depending on your system
+
+  To use the virtual machine you need to activate it before doing anything else. 
+  This needs to be done before you start installing software in your virtual machine. Then the virtual machine needs to be activated before running Phylup.
+
+  `source NameOfYourENV/bin/activate`
+
+  and to deactivate it: `deactivate`
+
+***
+
