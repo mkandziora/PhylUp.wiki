@@ -58,11 +58,14 @@ There is an example config file in `./data/localblast.config`
                         It can be set to any ranks defined in the ncbi taxonomy browser.
     * **different_level:** True or False. Makes hierarchical adding of sequences possible - see Asteroideae example.
     * **identical\_seqs:** True or False; set to True if identical sequences shall be kept
+    * **preferred_taxa:** True or False; set to True if you use the wrapper mapOTU()
+      * **allow_parent:** True or False, set to True if preferred_taxa is set to True, but instead of mapping exact ncbi taxa, you want to allow for parent taxa as well - experimental and memory heavy
+      * **preferred_taxa_fn:** Path to file where to store the ids of the preferred taxa.
         
   * **Tree Calculation**:
     * **update_tree:** True or False. Set to true if you want to calculate an updated phylogeny from within the program. Often not advisable as HighPerformanceClusters are often set up in different ways and the tool might not make the use of the power of the cluster.
 
-    * **backbone:** True or False. Set to true if you only want to add new sequences to existing tree, without recalculating the full tree. 
+    * **backbone:** True or False. Set to true if you only want to add new sequences to an existing tree, without recalculating the full tree. 
     * **modeltest\_criteria:** must be BIC, AIC or AICc; defined which information criterion is used to select substitution model for the alignment
        
   * **Internal settings:**
