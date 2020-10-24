@@ -58,7 +58,7 @@ There is an example config file in `./data/localblast.config`
                         It can be set to any ranks defined in the ncbi taxonomy browser.
     * **different_level:** True or False. Makes hierarchical adding of sequences possible - see Asteroideae example.
     * **identical\_seqs:** True or False; set to True if identical sequences shall be kept
-    * **preferred_taxa:** True or False; set to True if you use the wrapper mapOTU()
+    * **preferred_taxa:** True or False; set to True if you use the wrapper run_multiple() and want to match taxa across loci
       * **allow_parent:** True or False, set to True if preferred_taxa is set to True, but instead of mapping exact ncbi taxa, you want to allow for parent taxa as well - experimental and memory heavy
       * **preferred_taxa_fn:** Path to file where to store the ids of the preferred taxa.
         
