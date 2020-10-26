@@ -61,7 +61,9 @@ run from within the PhylUp main folder:
   * **Install the taxonomic rank database:**
        *  `wget 'ftp://ftp.ncbi.nlm.nih.gov/pub/taxonomy/taxdump.tar.gz'`
        *  `gunzip  -cd taxdump.tar.gz | (tar xvf - names.dmp nodes.dmp)`  
-       *  move files into `data/`
+       *  move files into `data/`:
+            * `mv names.dmp data/` 
+             * `mv nodes.dmp data/`
        *  `rm taxdump.tar.gz`
 
          
