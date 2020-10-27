@@ -82,9 +82,8 @@ run from within the PhylUp main folder:
  * **To test installation:**      
 run:
 
- `python3 ./tests/tests_setup.py`
- 
- `pytest tests/test_*`
+  *`python3 ./tests/tests_setup.py`
+  * `pytest tests/test_*`
 
 
 #### optional: install a virtual environment
