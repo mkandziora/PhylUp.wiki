@@ -91,8 +91,8 @@ run:
   This is very useful if you want to run it on a cluster and/or do not want to change already installed python packages on your computer.
   A virtual environment will locally install the packages needed.
 
-  `pip install virtualenv` 
-  `virtualenv -p python3 NameOfYourENV`  # you may need to just say `python` instead of `python3`, depending on your system
+  * `pip install virtualenv` 
+  * `virtualenv -p python3 NameOfYourENV`  # you may need to just say `python` instead of `python3`, depending on your system
 
   To use the virtual machine you need to activate it before doing anything else. 
   This needs to be done before you start installing software in your virtual machine. Then the virtual machine needs to be activated before running Phylup.
