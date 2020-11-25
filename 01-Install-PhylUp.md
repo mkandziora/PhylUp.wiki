@@ -1,5 +1,5 @@
 #### 1. install the dependencies:
-On a Linux machine check [here](https://github.com/mkandziora/PhylUp/blob/dev/install_req.bash) for an example bash code on how to install the required dependencies.
+On a Linux machine check [here](https://github.com/mkandziora/PhylUp/blob/dev/install_req.bash) for an example bash code on how to install the required dependencies:
 
 * [PaPaRa](http://sco.h-its.org/exelixis/web/software/papara/index.html) - alignment tool
 * [RAxML-NG](https://github.com/amkozlov/raxml-ng/archive/master.zip) - tree estimation program
