@@ -1,8 +1,13 @@
-[[https://github.com/mkandziora/PhylUp/blob/dev/class_structure.png | Overview]] 
+
+
+
+<img src="https://github.com/mkandziora/PhylUp/blob/dev/class_structure.png" width="750">
+
 
 The PhylUp workflow consists of several classes and associated packages, that are all called by the main class PhylUp. 
-First, all settings are being set by calling the Config package. If needed databases are not present, they will be downloaded via the db\_updater. In the beginning, the InputCleaner class is called to clean the input. All functions related to BLAST are found in blast.py, all taxonomic conversions are being done by the [ncbiTAXONparser](https://github.com/mkandziora/ncbiTAXONparser) package. PhylUp calls functions from blast to retrieve new sequences, which then go through the different filter classes before adding them to the alignment. 
+First, all settings are being set by calling the Config package. If needed databases are not present, they will be downloaded via the db\_updater. In the beginning, the InputCleaner class cleans the input. All functions related to BLAST are found in blast.py, all taxonomic conversions are being done by the [ncbiTAXONparser](https://github.com/mkandziora/ncbiTAXONparser) package. Newly found sequences are being filtered by the different classes of the Sequence Filter. Finally, the AlnUpdater and TreeUpdater classes are being called. 
 
-[[https://github.com/mkandziora/PhylUp/blob/dev/sequence_filters.png | Overview]] 
+<img src="https://github.com/mkandziora/PhylUp/blob/dev/filter_steps_explanation_Dez2020.png" width="500">
 
-Finally, the AlnUpdater and TreeUpdater classes are being called. The [Concat](https://github.com/mkandziora/phylogenetic_concatenation) package can be used after extending the single-locus alignments to get a concatenated dataset. Before the program can run, its dependent software tools, RAxML-NG, blast+ PaPaRa, EPA-NG, ModelTest-NG, and the blast database need to be installed. IWe added a script that should do the steps automatically for a LINUX OS (run sh install_req.bash from the PhylUp main folder). PhylUp itself depends on various python packages (Biopython, dendropy, pandas, etc.). Detailed instructions on how to install all the dependencies can be found on [[01 Install PhylUp]]
+The [Concat](https://github.com/mkandziora/phylogenetic_concatenation) package can be used after extending the single-locus alignments to get a concatenated dataset. 
+Before the program can run, its dependent software tools, RAxML-NG, blast+ PaPaRa, EPA-NG, ModelTest-NG, and the blast database need to be installed. PhylUp itself depends on various python packages (Biopython, dendropy, pandas, etc.). Detailed instructions on how to install all the dependencies can be found on [[01 Install PhylUp]]
