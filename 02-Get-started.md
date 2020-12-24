@@ -1,9 +1,8 @@
 #### **1. Write your analysis file**
 To get started you need a python analysis file where you define your input, example scripts can be found in the main folder. Further settings for the alignment building process and filtering options are being done in the configuration file - see 03.
 
-##### python analysis file
 
-To set up an analysis that will add sequences that are similar and long enough to the input as long as they are no subsequences of an already existing sequence, until the taxon reached the threshold. The sequences retrieved from the BLAST search/during the updating are being filtered according to the settings in the configuration file.
+To set up an analysis that will add sequences that are similar and long enough to the input as long as they are no subsequences of an already existing sequence until the taxon reached the threshold. The sequences retrieved from the BLAST search/during the updating are being filtered before a new blast round begins.
 
 There is an example file in `example_analysis.py`, it comes with a tiny sample dataset in `tests/data/tiny_example`.
 
@@ -15,7 +14,7 @@ There is an example file in `example_analysis.py`, it comes with a tiny sample d
 * **workdir**: path to your working directory, the folder where intermediate and result files shall be stored.
 * **configfi**: path to your configuration file, configuration options are explained in "03 Settings options".
 
-Note: Specified paths have to start either from your root directory (e.g. `/home/USER/PhylUp/path/to/file`), or can be relative from within the PhylUp main folder (`./path/to/file`).
+Note: Specified paths have to start either from your root directory (e.g. `/home/USER/PhylUp/path/to/file`) or can be relative from within the PhylUp main folder (`./path/to/file`).
 
 Besides the standard definition, there are more input options, see below. Currently supported are:
 * **ignore_acc_list**: A list of sequences that shall not be added, or if it is part of the input it will be removed. This needs to be formatted as a python list containing the GenBank identifiers (e.g. `[accession number, accession number]`).
