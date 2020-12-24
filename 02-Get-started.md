@@ -1,5 +1,6 @@
 #### **1. Write your analysis file**
-To get started you need a python analysis file where you define your input, example scripts can be found in the main folder. Further settings for the alignment building process and filtering options are being done in the configuration file - see 03.
+To get started you need a python analysis file where you define your input, example scripts can be found in the main folder. Further settings for the alignment building process and filtering options are being done in the configuration file - see [[03 Settings options]].
+For more examples see [[04 advanced analyses]].
 
 
 To set up an analysis that will add sequences that are similar and long enough to the input as long as they are no subsequences of an already existing sequence until the taxon reached the threshold. The sequences retrieved from the BLAST search/during the updating are being filtered before a new blast round begins.
