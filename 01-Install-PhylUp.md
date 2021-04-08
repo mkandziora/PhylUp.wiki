@@ -59,6 +59,7 @@ run from within the PhylUp main folder:
         * `rm *.tar.gz*`
 
   * **Install the taxonomic rank database:**
+       *  `cd /to/your/folder/of/PhylUp`
        *  `wget 'ftp://ftp.ncbi.nlm.nih.gov/pub/taxonomy/taxdump.tar.gz'`
        *  `gunzip  -cd taxdump.tar.gz | (tar xvf - names.dmp nodes.dmp)`  
        *  move files into `data/`:
@@ -82,7 +83,7 @@ run from within the PhylUp main folder:
  * **To test installation:**      
 run:
 
-  *`python3 ./tests/tests_setup.py`
+  * `python3 ./tests/tests_setup.py`
   * `pytest tests/test_*`
 
 
