@@ -76,7 +76,7 @@ run from within the PhylUp main folder:
     If you want to update the databases by hand:
 
        * blast db: repeat the steps listed under 'Install a local Blast database'
-       * taxonomy db: run `update_blastdb taxdb`
+       * taxonomy db: run `update_blastdb.pl taxdb`
        * rank db: repeat the steps listed under 'install the taxonomic rank database'
    
  ***
