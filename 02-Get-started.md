@@ -32,7 +32,7 @@ The blasting takes unfortuntaly quite some time, especially for larger alignment
 
 #### **3. Concatenate different single-gene PhylUp runs:**
     
-Just as an example: After generating multiple single-gene PhylUp runs, the data can be combined using [phylogenetic concatenation](https://github.com/mkandziora/phylogenetic_concatenation.git). See for an example `example_concat.py` (in this repository) - you will need to update the path to the single-gene working directories and set a name for the concatenated working directory.
+Just as an example: After generating multiple single-gene PhylUp runs, the data can be combined using [phylogenetic concatenation](https://github.com/mkandziora/phylogenetic_concatenation.git). See for an example `example_concat_phylup.py` within that repository for an example. You need to update the path to the single-gene working directories and set a name for the concatenated working directory before executing the file.
 
 
 #### **4. Navigating the output:**
