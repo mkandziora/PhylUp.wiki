@@ -75,11 +75,11 @@ run from within the PhylUp main folder:
 
     They can be automatically updated:
        * run `python ./update_databases.py` 
-       * the blast database will only be updated if they are older than 90 days, the other databases will be updated independent of age.
+       * the blast database will only be updated if they are older than 90 days, the other databases will be updated independently of age.
     
     If you want to update the databases by hand:
 
-       * blast db: repeat the steps listed under 'Install a local Blast database'
+       * blast db: `update_blastdb.pl nt`
        * taxonomy db: run `update_blastdb.pl taxdb`
        * rank db: repeat the steps listed under 'install the taxonomic rank database'
    
