@@ -72,6 +72,10 @@ run from within the PhylUp main folder:
     
     The databases need to be updated regularly, the program will check the dates of your databases and will remember you to update the databases. If you set your analysis to run interactive and your databases are older, you will be asked for input, if you want to update them. 
     Please note, that the interactive mode does not work on remote machines with scheduling systems, to stop the program from asking, change the following line in your analysis file from `conf = ConfigObj(configfi, workdir)` to `conf = ConfigObj(configfi, workdir,  interactive=False)`.
+
+    They can be automatically updated:
+       * run `python ./update_databases.py` 
+       * the blast database will only be updated if they are older than 90 days, the other databases will be updated independent of age.
     
     If you want to update the databases by hand:
 
